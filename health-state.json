@@ -16,7 +16,7 @@
   "status": "active"
  },
  "animetoast": {
-  "fails": 7,
+  "fails": 8,
   "status": "broken"
  },
  "animeworld": {
@@ -24,11 +24,11 @@
   "status": "active"
  },
  "aniworld": {
-  "fails": 3,
+  "fails": 4,
   "status": "broken"
  },
  "anizone": {
-  "fails": 2,
+  "fails": 3,
   "status": "broken"
  },
  "atsumaru": {
@@ -40,7 +40,7 @@
   "status": "active"
  },
  "comix": {
-  "fails": 2,
+  "fails": 3,
   "status": "broken"
  },
  "decadencescans": {
@@ -60,7 +60,7 @@
   "status": "active"
  },
  "harmonyscan": {
-  "fails": 65,
+  "fails": 66,
   "status": "broken"
  },
  "hijala": {
@@ -212,7 +212,7 @@
   "status": "active"
  },
  "senkuro": {
-  "fails": 2,
+  "fails": 3,
   "status": "broken"
  },
  "shinobiscans": {
