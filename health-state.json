@@ -16,7 +16,7 @@
   "status": "active"
  },
  "animetoast": {
-  "fails": 12,
+  "fails": 13,
   "status": "broken"
  },
  "animeworld": {
@@ -24,7 +24,7 @@
   "status": "active"
  },
  "aniworld": {
-  "fails": 8,
+  "fails": 9,
   "status": "broken"
  },
  "anizone": {
@@ -60,7 +60,7 @@
   "status": "active"
  },
  "harmonyscan": {
-  "fails": 70,
+  "fails": 71,
   "status": "broken"
  },
  "hijala": {
