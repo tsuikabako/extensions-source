@@ -16,7 +16,7 @@
   "status": "active"
  },
  "animetoast": {
-  "fails": 14,
+  "fails": 15,
   "status": "broken"
  },
  "animeworld": {
@@ -24,11 +24,11 @@
   "status": "active"
  },
  "aniworld": {
-  "fails": 10,
+  "fails": 11,
   "status": "broken"
  },
  "anizone": {
-  "fails": 1,
+  "fails": 0,
   "status": "active"
  },
  "atsumaru": {
@@ -40,7 +40,7 @@
   "status": "active"
  },
  "comix": {
-  "fails": 1,
+  "fails": 0,
   "status": "active"
  },
  "decadencescans": {
@@ -60,7 +60,7 @@
   "status": "active"
  },
  "harmonyscan": {
-  "fails": 72,
+  "fails": 73,
   "status": "broken"
  },
  "hijala": {
@@ -132,7 +132,7 @@
   "status": "active"
  },
  "mangaeclipse": {
-  "fails": 1,
+  "fails": 0,
   "status": "active"
  },
  "mangagoku": {
@@ -180,16 +180,16 @@
   "status": "active"
  },
  "novelcoolen": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "novelcooles": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "okanime": {
-  "fails": 1,
-  "status": "active"
+  "fails": 2,
+  "status": "broken"
  },
  "orcamanga": {
   "fails": 0,
@@ -212,7 +212,7 @@
   "status": "active"
  },
  "senkuro": {
-  "fails": 1,
+  "fails": 0,
   "status": "active"
  },
  "shinobiscans": {
