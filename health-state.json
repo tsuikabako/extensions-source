@@ -16,7 +16,7 @@
   "status": "active"
  },
  "animetoast": {
-  "fails": 15,
+  "fails": 16,
   "status": "broken"
  },
  "animeworld": {
@@ -24,7 +24,7 @@
   "status": "active"
  },
  "aniworld": {
-  "fails": 11,
+  "fails": 12,
   "status": "broken"
  },
  "anizone": {
@@ -60,11 +60,11 @@
   "status": "active"
  },
  "harmonyscan": {
-  "fails": 73,
+  "fails": 74,
   "status": "broken"
  },
  "hijala": {
-  "fails": 1,
+  "fails": 0,
   "status": "active"
  },
  "hunlightcomics": {
@@ -180,15 +180,15 @@
   "status": "active"
  },
  "novelcoolen": {
-  "fails": 1,
-  "status": "active"
+  "fails": 2,
+  "status": "broken"
  },
  "novelcooles": {
-  "fails": 1,
-  "status": "active"
+  "fails": 2,
+  "status": "broken"
  },
  "okanime": {
-  "fails": 2,
+  "fails": 3,
   "status": "broken"
  },
  "orcamanga": {
