@@ -16,7 +16,7 @@
   "status": "active"
  },
  "animetoast": {
-  "fails": 19,
+  "fails": 20,
   "status": "broken"
  },
  "animeworld": {
@@ -24,7 +24,7 @@
   "status": "active"
  },
  "aniworld": {
-  "fails": 15,
+  "fails": 16,
   "status": "broken"
  },
  "anizone": {
@@ -60,7 +60,7 @@
   "status": "active"
  },
  "harmonyscan": {
-  "fails": 77,
+  "fails": 78,
   "status": "broken"
  },
  "hijala": {
@@ -80,7 +80,7 @@
   "status": "active"
  },
  "kazokuden": {
-  "fails": 3,
+  "fails": 4,
   "status": "broken"
  },
  "kickassanime": {
@@ -156,7 +156,7 @@
   "status": "active"
  },
  "mangatuk": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "manhatok": {
@@ -188,7 +188,7 @@
   "status": "active"
  },
  "okanime": {
-  "fails": 6,
+  "fails": 7,
   "status": "broken"
  },
  "orcamanga": {
