@@ -1,7 +1,11 @@
 # Written by tools/check-health.py: do not edit (status.toml overrides it by hand).
 animetoast = "broken"
 aniworld = "broken"
+anizone = "broken"
+comix = "broken"
 harmonyscan = "broken"
+hijala = "broken"
 kagane = "broken"
 kazokuden = "broken"
 okanime = "broken"
+senkuro = "broken"
