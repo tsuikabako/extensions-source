@@ -1,4 +1,5 @@
 # Written by tools/check-health.py: do not edit (status.toml overrides it by hand).
+animeparadise = "broken"
 animetoast = "broken"
 aniworld = "broken"
 anizone = "broken"
