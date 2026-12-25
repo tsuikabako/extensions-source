@@ -12,11 +12,11 @@
   "status": "active"
  },
  "animeparadise": {
-  "fails": 13,
+  "fails": 14,
   "status": "broken"
  },
  "animetoast": {
-  "fails": 50,
+  "fails": 51,
   "status": "broken"
  },
  "animeworld": {
@@ -24,11 +24,11 @@
   "status": "active"
  },
  "aniworld": {
-  "fails": 46,
+  "fails": 47,
   "status": "broken"
  },
  "anizone": {
-  "fails": 25,
+  "fails": 26,
   "status": "broken"
  },
  "atsumaru": {
@@ -40,11 +40,11 @@
   "status": "active"
  },
  "comix": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "decadencescans": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "desu": {
@@ -56,15 +56,15 @@
   "status": "active"
  },
  "galaxydegenscans": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "harmonyscan": {
-  "fails": 108,
+  "fails": 109,
   "status": "broken"
  },
  "hijala": {
-  "fails": 28,
+  "fails": 29,
   "status": "broken"
  },
  "hunlightcomics": {
@@ -76,11 +76,11 @@
   "status": "active"
  },
  "kagane": {
-  "fails": 29,
+  "fails": 30,
   "status": "broken"
  },
  "kazokuden": {
-  "fails": 34,
+  "fails": 35,
   "status": "broken"
  },
  "kickassanime": {
@@ -132,7 +132,7 @@
   "status": "active"
  },
  "mangaeclipse": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "mangagoku": {
@@ -168,7 +168,7 @@
   "status": "active"
  },
  "manhwareads": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "monoschinos": {
@@ -180,15 +180,15 @@
   "status": "active"
  },
  "novelcoolen": {
-  "fails": 8,
+  "fails": 9,
   "status": "broken"
  },
  "novelcooles": {
-  "fails": 8,
+  "fails": 9,
   "status": "broken"
  },
  "okanime": {
-  "fails": 37,
+  "fails": 38,
   "status": "broken"
  },
  "orcamanga": {
@@ -216,7 +216,7 @@
   "status": "active"
  },
  "shinobiscans": {
-  "fails": 0,
+  "fails": 1,
   "status": "active"
  },
  "sleepytranslations": {
